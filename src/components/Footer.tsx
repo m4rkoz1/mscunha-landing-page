@@ -4,27 +4,9 @@ import { Mail, Phone, ExternalLink } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white py-16">
+    <footer className="bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 text-white py-12 sm:py-16">
       <div className="container mx-auto px-6">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
-          {/* Brand Section */}
-          <div className="space-y-6">
-            <div className="flex items-center space-x-3">
-              <img src={logo} alt="MS Cunha" className="h-10 w-auto" />
-              <span className="text-2xl font-bold font-mono">MS Cunha</span>
-            </div>
-            
-            <p className="text-slate-300 leading-relaxed">
-              Especialistas em infraestrutura de TI, oferecendo soluções tecnológicas 
-              inovadoras para o crescimento sustentável do seu negócio.
-            </p>
-            
-            <div className="flex items-center text-sm text-slate-400">
-              <div className="w-2 h-2 bg-emerald-500 rounded-full mr-2 animate-pulse"></div>
-              Sistema online e operacional
-            </div>
-          </div>
-          
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12 mb-8 sm:mb-12 max-w-4xl mx-auto">
           {/* Services */}
           <div className="space-y-6">
             <h3 className="text-xl font-semibold text-white">Serviços</h3>
@@ -79,17 +61,19 @@ const Footer = () => {
         
         <Separator className="bg-slate-700 mb-8" />
         
-        <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+        <div className="flex flex-col lg:flex-row justify-between items-center space-y-4 lg:space-y-0 text-center lg:text-left">
           <div className="text-slate-400 text-sm">
             © 2024 MS Cunha - Soluções em TI. Todos os direitos reservados.
           </div>
           
-          <div className="flex items-center space-x-6 text-sm text-slate-400">
-            <span className="hover:text-white transition-colors cursor-pointer">Política de Privacidade</span>
-            <span>•</span>
-            <span className="hover:text-white transition-colors cursor-pointer">Termos de Uso</span>
-            <span>•</span>
+          <div className="flex flex-col sm:flex-row items-center space-y-2 sm:space-y-0 sm:space-x-6 text-sm text-slate-400">
+            <div className="flex items-center space-x-4 sm:space-x-6">
+              <span className="hover:text-white transition-colors cursor-pointer">Política de Privacidade</span>
+              <span className="hidden sm:inline">•</span>
+              <span className="hover:text-white transition-colors cursor-pointer">Termos de Uso</span>
+            </div>
             <div className="flex items-center">
+              <span className="hidden sm:inline mr-2">•</span>
               <span>Desenvolvido com</span>
               <span className="text-red-500 mx-1">♥</span>
               <span>pela MS Cunha</span>

@@ -28,50 +28,57 @@ const contactInfo = [
 
 const stats = [
   { icon: Users, number: "50+", label: "Clientes Atendidos" },
-  { icon: Award, number: "5+", label: "Anos de Experiência" },
+  { icon: Award, number: "20", label: "Anos de Experiência" },
   { icon: Clock, number: "24/7", label: "Suporte Técnico" }
 ];
 
 const Contact = () => {
   return (
-    <section id="contact" className="py-24 bg-gradient-to-b from-muted/30 to-background">
-      <div className="container mx-auto px-6">
+    <section id="contact" className="py-24 bg-gradient-to-b from-slate-800 via-slate-900 to-slate-900 relative overflow-hidden">
+      {/* Background Elements */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute top-0 left-0 w-full h-full bg-[linear-gradient(rgba(16,185,129,0.05)_1px,transparent_1px),linear-gradient(90deg,rgba(16,185,129,0.05)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
+        <div className="absolute top-20 left-20 w-64 h-64 bg-gradient-to-r from-emerald-500/10 to-cyan-500/10 rounded-full blur-3xl animate-float"></div>
+        <div className="absolute bottom-20 right-20 w-80 h-80 bg-gradient-to-r from-blue-500/10 to-purple-500/10 rounded-full blur-3xl animate-float" style={{animationDelay: '3s'}}></div>
+      </div>
+      
+      <div className="container mx-auto px-6 relative z-10">
         {/* Header */}
-        <div className="text-center mb-20 animate-fade-in">
-          <div className="inline-flex items-center px-4 py-2 rounded-full bg-accent/10 text-accent text-sm font-medium mb-6">
-            <MessageSquare className="w-4 h-4 mr-2" />
+        <div className="text-center mb-16 sm:mb-20 animate-fade-in px-4 sm:px-0">
+          <div className="inline-flex items-center px-6 py-3 rounded-full bg-gradient-to-r from-emerald-500/20 to-cyan-500/20 border border-emerald-500/30 text-emerald-300 text-sm font-semibold mb-8 backdrop-blur-sm">
+            <MessageSquare className="w-4 h-4 mr-2 animate-pulse" />
             Fale Conosco
           </div>
           
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-            Vamos <span className="bg-gradient-primary bg-clip-text text-transparent">Conversar</span>?
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-black mb-8 text-white">
+            Vamos <span className="bg-gradient-to-r from-emerald-400 via-cyan-300 to-blue-400 bg-clip-text text-transparent">Conversar</span>?
           </h2>
           
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Pronto para transformar a infraestrutura de TI da sua empresa? 
+          <p className="text-xl sm:text-2xl text-slate-300 max-w-3xl mx-auto leading-relaxed font-light">
+            Pronto para transformar a <span className="text-emerald-400 font-semibold">infraestrutura de TI</span> da sua empresa? 
             Nossa equipe especializada está aqui para ajudar.
           </p>
         </div>
         
         {/* Stats */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12 sm:mb-16 px-4 sm:px-0">
           {stats.map((stat, index) => (
             <div 
               key={index}
-              className="text-center p-6 animate-slide-up"
+              className="text-center p-4 sm:p-6 animate-slide-up"
               style={{ animationDelay: `${index * 100}ms` }}
             >
-              <div className="w-16 h-16 mx-auto mb-4 bg-gradient-primary rounded-2xl flex items-center justify-center shadow-lg">
-                <stat.icon className="w-8 h-8 text-white" />
+              <div className="w-12 sm:w-16 h-12 sm:h-16 mx-auto mb-3 sm:mb-4 bg-gradient-primary rounded-2xl flex items-center justify-center shadow-lg">
+                <stat.icon className="w-6 sm:w-8 h-6 sm:h-8 text-white" />
               </div>
-              <div className="text-3xl font-bold text-foreground mb-2">{stat.number}</div>
-              <div className="text-muted-foreground font-medium">{stat.label}</div>
+              <div className="text-2xl sm:text-3xl font-bold text-emerald-400 mb-2">{stat.number}</div>
+              <div className="text-slate-300 font-medium text-sm sm:text-base">{stat.label}</div>
             </div>
           ))}
         </div>
         
         {/* Contact Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mb-12 sm:mb-16 px-4 sm:px-0">
           {contactInfo.map((contact, index) => (
             <Card 
               key={index}
@@ -105,58 +112,7 @@ const Contact = () => {
           ))}
         </div>
         
-        {/* CTA Section */}
-        <Card className="relative overflow-hidden shadow-xl animate-slide-up border-primary/20" style={{ animationDelay: '500ms' }}>
-          {/* Animated Background */}
-          <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-accent bg-[length:400%_400%] animate-gradient-shift"></div>
-          <div className="absolute inset-0 bg-black/20"></div>
-          
-          <CardHeader className="text-center relative z-10 text-white">
-            <CardTitle className="text-3xl md:text-4xl font-bold flex items-center justify-center mb-4">
-              <MessageSquare className="w-8 h-8 mr-3" />
-              Consultoria Especializada
-            </CardTitle>
-            <CardDescription className="text-white/90 text-xl max-w-2xl mx-auto">
-              Nossa equipe técnica possui certificações internacionais e anos de experiência 
-              em projetos de infraestrutura empresarial.
-            </CardDescription>
-          </CardHeader>
-          
-          <CardContent className="text-center space-y-8 relative z-10">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-white/90 max-w-2xl mx-auto">
-              <div className="space-y-2">
-                <div className="font-semibold">Diagnóstico Gratuito</div>
-                <div className="text-sm">Análise completa da sua infraestrutura atual</div>
-              </div>
-              <div className="space-y-2">
-                <div className="font-semibold">Proposta Personalizada</div>
-                <div className="text-sm">Soluções sob medida para seu negócio</div>
-              </div>
-            </div>
-            
-            <div className="flex flex-col sm:flex-row gap-6 justify-center">
-              <Button 
-                size="lg"
-                variant="secondary"
-                className="bg-white hover:bg-white/90 text-primary border-0 shadow-lg hover:scale-105 transition-all duration-300 px-8 py-4"
-                onClick={() => window.open('https://wa.me/5521998613487', '_blank')}
-              >
-                <Phone className="w-5 h-5 mr-3" />
-                Iniciar Conversa no WhatsApp
-              </Button>
-              
-              <Button 
-                size="lg"
-                variant="outline"
-                className="border-white/30 text-white hover:bg-white/10 hover:border-white/50 px-8 py-4 transition-all duration-300"
-                onClick={() => window.open('mailto:contato@mscunha.com', '_blank')}
-              >
-                <Mail className="w-5 h-5 mr-3" />
-                Solicitar Orçamento
-              </Button>
-            </div>
-          </CardContent>
-        </Card>
+
       </div>
     </section>
   );
