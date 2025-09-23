@@ -145,10 +145,7 @@ const Hero = () => {
             {/* Subtitle */}
             <div className="animate-slide-up delay-400">
               <p className="text-xl sm:text-2xl md:text-3xl text-slate-300 mb-12 max-w-4xl mx-auto leading-relaxed font-light px-4 sm:px-0">
-                Transformamos empresas através de 
-                <span className="text-transparent bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text font-semibold">tecnologia avançada</span>, 
-                <span className="text-transparent bg-gradient-to-r from-emerald-400 to-teal-400 bg-clip-text font-semibold">segurança inteligente</span> e 
-                <span className="text-transparent bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text font-semibold">infraestrutura robusta</span>.
+                Transformamos empresas através de <span className="text-transparent bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text font-semibold">tecnologia avançada</span>, <span className="text-transparent bg-gradient-to-r from-emerald-400 to-teal-400 bg-clip-text font-semibold">segurança inteligente</span> e <span className="text-transparent bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text font-semibold">infraestrutura robusta</span>.
               </p>
             </div>
             
