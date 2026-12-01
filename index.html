@@ -1,28 +1,454 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/notebook-favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <title>MS Cunha - Soluções em TI | Infraestrutura e Segurança</title>
-    <meta name="description" content="MS Cunha oferece soluções completas em infraestrutura de TI, segurança eletrônica, servidores e controle de acesso. Entre em contato: contato@mscunha.com" />
-    <meta name="author" content="MS Cunha" />
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mscunha.cc — Sites, apps Android e automações</title>
+  <meta name="description" content="Desenvolvimento de sites profissionais, aplicativos web e Android sob medida e automações de tarefas de escritório no PC. Do briefing à entrega, com suporte de verdade.">
+  <meta name="theme-color" content="#f7f7f4">
 
-    <meta property="og:title" content="MS Cunha - Soluções em TI | Infraestrutura e Segurança" />
-    <meta property="og:description" content="Especialistas em infraestrutura de TI, segurança eletrônica e gerenciamento de servidores. Sua tecnologia em boas mãos." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="mscunha.cc — Sites, apps Android e automações">
+  <meta property="og:description" content="Sites profissionais, aplicativos web e Android e automações de escritório. Menos trabalho manual, mais tempo para o que importa.">
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@lovable_dev" />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
-  </head>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
 
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "mscunha.cc",
+    "url": "https://mscunha.cc",
+    "description": "Desenvolvimento de sites profissionais, aplicativos web e Android sob medida e automações de tarefas de escritório.",
+    "areaServed": "BR",
+    "email": "contato@mscunha.cc",
+    "telephone": "+55-21-99861-3487"
+  }
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="mscunha.cc — início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" focusable="false">
+            <path d="M8 35v-9a8 8 0 0 1 16 0v9M24 26a8 8 0 0 1 16 0v9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">mscunha<span class="brand-dot">.</span><span class="brand-suffix">cc</span></span>
+      </a>
+
+      <nav class="site-nav" id="menu" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+        <a class="nav-cta" href="https://wa.me/5521998613487?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+          Pedir orçamento
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+        <span class="menu-toggle-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="eyebrow reveal" style="--i:0">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          Sites · Apps Android · Automações
+        </p>
+
+        <h1 class="hero-title reveal" id="hero-title" style="--i:1">
+          Sites, apps e automações que <em>trabalham</em> por você.
+        </h1>
+
+        <p class="hero-lead reveal" style="--i:2">
+          Desenvolvo sites profissionais, aplicativos web e Android sob medida e
+          automações para as tarefas repetitivas do escritório — do briefing à
+          entrega, com código limpo e suporte de verdade.
+        </p>
+
+        <div class="hero-actions reveal" style="--i:3">
+          <a class="btn btn-primary" href="https://wa.me/5521998613487?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+            Pedir orçamento
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#servicos">Ver serviços</a>
+        </div>
+
+        <ul class="hero-meta reveal" style="--i:4">
+          <li>Orçamento sem compromisso</li>
+          <li>Resposta em até 1 dia útil</li>
+          <li>Projetos online, para todo o Brasil</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Faixa em movimento -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Sites profissionais</span><span class="marquee-sep">✦</span>
+          <span>Apps Android</span><span class="marquee-sep">✦</span>
+          <span>Sistemas web</span><span class="marquee-sep">✦</span>
+          <span>Automações</span><span class="marquee-sep">✦</span>
+          <span>Manutenção</span><span class="marquee-sep">✦</span>
+        </div>
+        <div class="marquee-group">
+          <span>Sites profissionais</span><span class="marquee-sep">✦</span>
+          <span>Apps Android</span><span class="marquee-sep">✦</span>
+          <span>Sistemas web</span><span class="marquee-sep">✦</span>
+          <span>Automações</span><span class="marquee-sep">✦</span>
+          <span>Manutenção</span><span class="marquee-sep">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Serviços -->
+    <section class="section services" id="servicos" aria-labelledby="servicos-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Serviços</p>
+          <h2 class="section-title reveal" id="servicos-title">
+            Do problema à solução, <em>sem rodeios</em>.
+          </h2>
+          <p class="section-note reveal">
+            Cada projeto começa com uma conversa e termina com algo funcionando:
+            um site no ar, um app em uso ou uma tarefa que deixou de ser manual.
+          </p>
+        </div>
+
+        <ol class="service-list">
+          <li class="service-item reveal">
+            <span class="service-num" aria-hidden="true">01</span>
+            <div class="service-body">
+              <h3>Sites profissionais</h3>
+              <p>Sites institucionais, landing pages e lojas: rápidos, responsivos, bem posicionados no Google e prontos para transformar visitas em contatos.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </li>
+
+          <li class="service-item reveal">
+            <span class="service-num" aria-hidden="true">02</span>
+            <div class="service-body">
+              <h3>Aplicativos web e Android</h3>
+              <p>Web apps, sistemas de gestão e aplicativos Android sob medida — do protótipo à publicação na Play Store — para substituir planilhas soltas e organizar o seu fluxo de trabalho.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </li>
+
+          <li class="service-item reveal">
+            <span class="service-num" aria-hidden="true">03</span>
+            <div class="service-body">
+              <h3>Automações de escritório</h3>
+              <p>Planilhas, e-mails, PDFs, relatórios e cópias de dados executados sozinhos no seu PC. Menos cliques repetidos, menos erro humano, mais tempo livre.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </li>
+
+          <li class="service-item reveal">
+            <span class="service-num" aria-hidden="true">04</span>
+            <div class="service-body">
+              <h3>Manutenção e evolução</h3>
+              <p>Suporte contínuo para o que já está no ar: correções, novas funcionalidades, melhorias de performance e ajustes conforme o negócio muda.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">
+              <svg viewBox="0 0 16 16"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section class="section about" id="sobre" aria-labelledby="sobre-title">
+      <div class="container about-grid">
+        <div class="about-head">
+          <p class="eyebrow reveal">Sobre</p>
+          <h2 class="section-title reveal" id="sobre-title">
+            Desenvolvimento feito <em>de perto</em>, sem enrolação.
+          </h2>
+        </div>
+
+        <div class="about-body">
+          <p class="about-lead reveal">
+            Trabalho com criação de sites profissionais, aplicativos e automações
+            de tarefas de escritório — sempre com foco em resolver um problema
+            concreto do dia a dia.
+          </p>
+          <p class="reveal">
+            Cada projeto começa entendendo como o seu trabalho funciona hoje:
+            quais tarefas se repetem, onde os dados se perdem e o que consome
+            tempo sem gerar valor. A partir disso, construo a solução mais
+            simples que resolve — sem tecnologia pela tecnologia.
+          </p>
+          <p class="reveal">
+            Você acompanha cada etapa, recebe o projeto documentado e conta com
+            suporte depois da entrega. Nada de caixa-preta.
+          </p>
+
+          <dl class="stats">
+            <div class="stat reveal">
+              <dt>Projetos entregues</dt>
+              <dd>80+</dd>
+            </div>
+            <div class="stat reveal">
+              <dt>Anos programando</dt>
+              <dd>8</dd>
+            </div>
+            <div class="stat reveal">
+              <dt>Clientes que voltam</dt>
+              <dd>95%</dd>
+            </div>
+          </dl>
+
+          <div class="stack reveal">
+            <p class="stack-label">Ferramentas que uso</p>
+            <ul class="stack-list">
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Android</li>
+              <li>Python</li>
+              <li>SQL</li>
+              <li>Excel / VBA</li>
+              <li>Power Automate</li>
+              <li>n8n</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section class="section projects" id="projetos" aria-labelledby="projetos-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">Projetos</p>
+          <h2 class="section-title reveal" id="projetos-title">
+            Sites que já estão <em>no ar</em>.
+          </h2>
+          <p class="section-note reveal">
+            Beleza, comércio, engenharia e indústria: cada projeto com o seu
+            jeito de vender — e todos feitos do zero, do layout ao código.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <a class="project-card reveal" href="https://ciliosrecreio.com.br" target="_blank" rel="noopener">
+            <figure class="project-media">
+              <img src="assets/projetos/sr-lash.jpg" alt="Página inicial do site SR Lash, com o título Sua beleza, em cada detalhe" loading="lazy" width="984" height="700">
+            </figure>
+            <div class="project-info">
+              <div>
+                <h3>SR Lash</h3>
+                <p>Studio de cílios e estética · Recreio, RJ</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <p class="project-desc">Site completo para o studio de Sueny Reis: serviços, galeria de resultados, depoimentos, página do curso e agendamento direto no WhatsApp.</p>
+            <ul class="project-tags">
+              <li>Site institucional</li>
+              <li>Galeria</li>
+              <li>Agendamento</li>
+            </ul>
+          </a>
+
+          <a class="project-card reveal" href="https://cleuton.mscunha.cc" target="_blank" rel="noopener">
+            <figure class="project-media">
+              <img src="assets/projetos/cleuton.jpg" alt="Página inicial do site Cleuton, com o título Escolheu? Chama o Cleuton" loading="lazy" width="984" height="700">
+            </figure>
+            <div class="project-info">
+              <div>
+                <h3>Cleuton</h3>
+                <p>Catálogo de produtos · Rio de Janeiro, RJ</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <p class="project-desc">Vitrine com 41 produtos, busca e filtros, carrinho e envio do pedido completo pelo WhatsApp — sem checkout complicado.</p>
+            <ul class="project-tags">
+              <li>Catálogo</li>
+              <li>Carrinho</li>
+              <li>WhatsApp</li>
+            </ul>
+          </a>
+
+          <a class="project-card reveal" href="https://aliancadelta.com.br" target="_blank" rel="noopener">
+            <figure class="project-media">
+              <img src="assets/projetos/alianca-delta.jpg" alt="Página inicial do site Aliança Delta Engenharia, com destaque para climatização e refrigeração" loading="lazy" width="984" height="700">
+            </figure>
+            <div class="project-info">
+              <div>
+                <h3>Aliança Delta Engenharia</h3>
+                <p>Climatização e refrigeração · Rio de Janeiro, RJ</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <p class="project-desc">Presença institucional para empresa de engenharia: serviços detalhados, clientes atendidos e formulário de solicitação de visita técnica.</p>
+            <ul class="project-tags">
+              <li>Institucional</li>
+              <li>Serviços</li>
+              <li>Formulário</li>
+            </ul>
+          </a>
+
+          <a class="project-card reveal" href="https://giannonefoods.com.br" target="_blank" rel="noopener">
+            <figure class="project-media">
+              <img src="assets/projetos/giannone-foods.jpg" alt="Página inicial do site Giannone Foods, com o título Líderes em morangos congelados e polpa de tomate" loading="lazy" width="984" height="700">
+            </figure>
+            <div class="project-info">
+              <div>
+                <h3>Giannone Foods</h3>
+                <p>Importadora de alimentos · B2B</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">
+                <svg viewBox="0 0 16 16"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <p class="project-desc">Site bilíngue (PT/EN) para importadora de congelados, com catálogo por categorias, diferenciais e captação de orçamentos para indústrias.</p>
+            <ul class="project-tags">
+              <li>Bilíngue</li>
+              <li>Catálogo</li>
+              <li>B2B</li>
+            </ul>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section contact" id="contato" aria-labelledby="contato-title">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow reveal">Contato</p>
+          <h2 class="section-title reveal" id="contato-title">
+            Conte o que precisa. Eu digo <em>como resolver</em>.
+          </h2>
+          <p class="contact-lead reveal">
+            Descreva em poucas linhas o seu cenário — o site, o app ou a tarefa
+            que consome o seu tempo. Respondo com um caminho e uma estimativa.
+          </p>
+
+          <ul class="contact-list reveal">
+            <li>
+              <span class="contact-label">WhatsApp</span>
+              <a href="https://wa.me/5521998613487" target="_blank" rel="noopener">(21) 99861-3487</a>
+            </li>
+            <li>
+              <span class="contact-label">E-mail</span>
+              <a href="mailto:contato@mscunha.cc">contato@mscunha.cc</a>
+            </li>
+            <li>
+              <span class="contact-label">Atendimento</span>
+              <span>Segunda a sexta, 9h às 18h</span>
+            </li>
+            <li>
+              <span class="contact-label">Onde</span>
+              <span>Rio de Janeiro · remoto para todo o Brasil</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required placeholder="Seu nome">
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required placeholder="voce@empresa.com.br">
+          </div>
+
+          <div class="field">
+            <label for="assunto">O que você precisa?</label>
+            <select id="assunto" name="assunto" required>
+              <option value="Site profissional">Site profissional</option>
+              <option value="Aplicativo web ou Android">Aplicativo web ou Android</option>
+              <option value="Automação de escritório">Automação de escritório</option>
+              <option value="Manutenção ou melhorias">Manutenção ou melhorias</option>
+              <option value="Outro assunto">Outro assunto</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required placeholder="Ex.: preciso de um site para minha empresa, ou de uma rotina que junte planilhas e envie relatórios por e-mail."></textarea>
+          </div>
+
+          <button class="btn btn-primary btn-block" type="submit">
+            Enviar pelo WhatsApp
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <p class="form-hint">O formulário abre o WhatsApp com a mensagem já preenchida. Nada é enviado para servidores.</p>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand brand-footer" href="#topo" aria-label="mscunha.cc — voltar ao início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" focusable="false">
+            <path d="M8 35v-9a8 8 0 0 1 16 0v9M24 26a8 8 0 0 1 16 0v9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">mscunha<span class="brand-dot">.</span><span class="brand-suffix">cc</span></span>
+      </a>
+      <p class="footer-tagline">Sites, apps e automações para o seu negócio.</p>
+      <nav class="footer-nav" aria-label="Navegação do rodapé">
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <p class="footer-legal">© <span id="ano">2026</span> mscunha.cc · Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5521998613487?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path fill="currentColor" d="M12.04 2C6.6 2 2.2 6.4 2.2 11.84c0 1.74.46 3.44 1.32 4.94L2 22l5.36-1.4a9.9 9.9 0 0 0 4.68 1.2h.01c5.43 0 9.84-4.4 9.84-9.84 0-2.63-1.02-5.1-2.88-6.96A9.77 9.77 0 0 0 12.04 2Zm0 1.8c2.15 0 4.17.84 5.69 2.36a8 8 0 0 1 2.36 5.68c0 4.44-3.61 8.05-8.06 8.05a8.1 8.1 0 0 1-4.1-1.12l-.3-.18-3.18.83.85-3.1-.2-.32a8.02 8.02 0 0 1-1.24-4.27c0-4.45 3.62-8.06 8.06-8.06Zm-3.1 4.3c-.16 0-.42.06-.64.3-.22.24-.84.82-.84 2s.86 2.32.98 2.48c.12.16 1.68 2.68 4.1 3.64 2.02.8 2.43.64 2.87.6.44-.04 1.42-.58 1.62-1.14.2-.56.2-1.04.14-1.14-.06-.1-.22-.16-.46-.28-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.94-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.42-1.34-1.66-.14-.24-.02-.37.1-.49.1-.1.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.3-.74-1.78-.2-.46-.4-.4-.54-.4h-.46Z"/>
+    </svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
 </html>
