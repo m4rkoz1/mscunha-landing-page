@@ -23,6 +23,8 @@ css/styles.css          estilos, layout responsivo e animações
 js/main.js              interações, formulário -> WhatsApp e efeitos de movimento
 assets/favicon.svg      logo/favicon da marca
 assets/projetos/*.jpg   capturas de tela dos projetos do portfólio
+Dockerfile              imagem nginx para deploy no Easypanel
+nginx.conf              configuração do servidor (cache, gzip, healthcheck)
 ```
 
 ## Contato já configurado
@@ -83,6 +85,34 @@ O número do WhatsApp deve estar no formato internacional **só com dígitos**:
 - Imagens do portfólio com `loading="lazy"` e dimensões declaradas.
 - Fontes do Google com fallback para fontes do sistema.
 - `scroll-margin-top` evita que o cabeçalho fixo cubra os títulos ao navegar.
+
+## Deploy no Easypanel (Dockerfile)
+
+O repositório já está pronto para o Easypanel:
+
+- **Repositório:** `https://github.com/m4rkoz1/mscunha-landing-page`
+- **Build:** Dockerfile na raiz (`/Dockerfile`)
+- **Porta do container:** `80`
+- **Healthcheck:** `GET /healthz`
+
+Passo a passo:
+
+1. No Easypanel, crie um projeto e adicione um serviço do tipo **App**.
+2. Em **Source**, escolha **GitHub** e selecione `m4rkoz1/mscunha-landing-page`, branch `main`.
+3. Em **Build**, selecione **Dockerfile** e use o caminho `Dockerfile`.
+4. Em **Domains**, adicione `mscunha.cc` (e `www.mscunha.cc`) e ative o HTTPS.
+5. Faça o deploy.
+
+No DNS, aponte o domínio para o IP do servidor do Easypanel. Se estiver usando
+Cloudflare, o registro pode ficar proxied (nuvem laranja) com SSL em **Full**.
+
+Para testar a imagem na sua máquina (precisa do Docker):
+
+```powershell
+docker build -t mscunha .
+docker run --rm -p 8080:80 mscunha
+# abra http://localhost:8080
+```
 
 ## Próximos passos possíveis
 
